@@ -1,0 +1,1 @@
+try{window.LIBRARY=JSON.parse(localStorage.getItem("tonoycapo.lib"))||[]}catch(e){window.LIBRARY=[]}
